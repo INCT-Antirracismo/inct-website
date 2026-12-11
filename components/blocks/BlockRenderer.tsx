@@ -39,7 +39,9 @@ export default async function BlockRenderer({
           block.centered && 'justify-center'
         )}
       >
-        <CustomRichText lexicalData={block.body as any} />
+        <CustomRichText
+          lexicalData={{ ...block.body, centered: block.centered } as any}
+        />
       </div>
     );
   }
